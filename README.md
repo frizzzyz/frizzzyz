@@ -35,9 +35,9 @@
 
 </div>
 
-<h2 align="center">Projects</h2>
+<h2 align="left">Projects</h2>
 
-<div align="center">
+<div align="left">
 
 **[cek-situs-judi](https://github.com/frizzzyz/cek-situs-judi)** - scanner indikasi situs judi: keyword scoring, TrustPositif, subdomain pasif, export CSV/JSON.
 
@@ -47,9 +47,9 @@
 
 </div>
 
-<h2 align="center">Contact</h2>
+<h2 align="left">Contact</h2>
 
-<div align="center">
+<div align="left">
 
 GitHub: [frizzzyz](https://github.com/frizzzyz) · LinkedIn: [Maulana Ilham](https://www.linkedin.com/in/maulana-ilham-al-amin-2169a1373/) · Instagram: [@frizzzyz_](https://instagram.com/frizzzyz_)
 
