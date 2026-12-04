@@ -25,7 +25,7 @@
 
 <h2 align="center">GitHub Stats</h2>
 
-<div align="center">
+<div align="left">
 
 ![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=frizzzyz&theme=github_dark)
 
@@ -35,7 +35,7 @@
 
 </div>
 
-<h2 align="center">Projects</h2>
+<h2 align="left">Projects</h2>
 
 <div align="center">
 
