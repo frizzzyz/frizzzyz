@@ -8,7 +8,7 @@
 
 <h2 align="left">About Me</h2>
 
-<p align="center">I build small tools that solve real problems, mostly around backend systems, data, and security. Currently learning by shipping: scanners, scrapers, and whatever the task needs.</p>
+<p align="left">I build small tools that solve real problems, mostly around backend systems, data, and security. Currently learning by shipping: scanners, scrapers, and whatever the task needs.</p>
 
 <h2 align="left">Tech Stack</h2>
 
@@ -23,7 +23,7 @@
 
 </div>
 
-<h2 align="center">GitHub Stats</h2>
+<h2 align="left">GitHub Stats</h2>
 
 <div align="center">
 
