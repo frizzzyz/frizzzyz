@@ -1,8 +1,8 @@
-<div align="center">
+<div align="left">
 
 <h1>Maulana Ilham</h1>
 
-<p>Backend developer and cybersecurity learner.</p>
+<p>Backend engineer and cybersecurity learner.</p>
 
 </div>
 
@@ -10,7 +10,7 @@
 
 <p align="center">I build small tools that solve real problems, mostly around backend systems, data, and security. Currently learning by shipping: scanners, scrapers, and whatever the task needs.</p>
 
-<h2 align="center">Tech Stack</h2>
+<h2 align="left">Tech Stack</h2>
 
 <div align="center">
 
