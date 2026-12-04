@@ -27,11 +27,11 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=frizzzyz&show_icons=true&theme=dark&hide_border=true)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=frizzzyz&theme=github_dark)
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=frizzzyz&theme=dark&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://github.com/frizzzyz)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=frizzzyz&layout=compact&theme=dark&hide_border=true)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=frizzzyz&theme=github_dark)
 
 </div>
 
